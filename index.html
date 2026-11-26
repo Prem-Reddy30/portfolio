@@ -1,300 +1,629 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      
-      <!-- =====BOX ICONS===== -->
-      <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-      <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-     
+    <meta name="description" content="Portfolio of Papasani Prem Chandar Reddy — B.Tech CSE (AI & ML) undergraduate, full-stack web developer, and AI/ML researcher.">
+    <title>Papasani Prem Chandar Reddy | Portfolio</title>
 
-      
-      
-          <!-- ======styles.css link===== -->
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
-    <title>Prem Portfolio</title>
-
-     <!--===== SCROLL REVEAL =====-->
-     <script src="https://unpkg.com/scrollreveal"></script>
 </head>
 <body>
-   
-    <header class="l-header">
+    <!-- ===== HEADER ===== -->
+    <header class="l-header" id="header">
         <nav class="nav bd-grid">
-            <div>
-                <a href="#" class="nav__logo">PAPASANI PREM CHANDAR REDDY</a>
-            </div>
+            <a href="#home" class="nav__logo">
+                <span class="nav__logo-mark">PR</span>
+                <span class="nav__logo-text">Prem Chandar Reddy</span>
+            </a>
 
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
                     <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
                     <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                    <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                    <li class="nav__item"><a href="#research" class="nav__link">Research</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#honors" class="nav__link">Honors</a></li>
                     <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
                 </ul>
             </div>
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
+
+            <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <i class="bx bx-menu"></i>
+            </button>
         </nav>
     </header>
 
     <main class="l-main">
-        <!--===== HOME =====-->
-        <section class="home bd-grid" id="home">
-            <div class="home__data">
-                <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">PREM REDDY</span><br></h1>
+        <!-- ===== HOME / HERO ===== -->
+        <section class="home section bd-grid" id="home">
+            <div class="home__content">
+                <div class="home__data">
+                    <span class="home__badge">B.Tech CSE (AI &amp; ML) &bull; Kalasalingam University</span>
+                    <h1 class="home__title">
+                        Hi, I'm<br>
+                        <span class="home__title-color">Papasani Prem Chandar Reddy</span>
+                    </h1>
+                    <p class="home__subtitle">
+                        Motivated AI &amp; ML undergraduate building data-driven deep learning models alongside responsive, user-focused full-stack web applications.
+                    </p>
 
-                <a href="#contact" class="button">Contact Me</a>
-            </div>
+                    <div class="home__actions">
+                        <a href="#projects" class="button">View Projects</a>
+                        <a href="#contact" class="button button--outline">Contact Me</a>
+                    </div>
 
-            <div class="home__social">
-                <a href="https://www.linkedin.com/in/premchandarreddy/" class="home__social-icon" target="_blank"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/Prem-Reddy30" class="home__social-icon"><i class='bx bxl-github' ></i></a>
-                <a href="https://mailto:premchandarreddy3010@gmail.com" class="home__social-icon"><i class='bx bx-mail-send' ></i></a>
-            </div>
+                    <div class="home__meta">
+                        <span><i class="bx bx-map"></i> Eluru, Andhra Pradesh</span>
+                        <span><i class="bx bx-phone"></i> +91 8885462451</span>
+                    </div>
 
-            <div class="home__img">
-                <img class="home__blob-img" src="prem.jpg" alt="home" width="50" height="60">
+                    <div class="home__social">
+                        <a href="https://www.linkedin.com/in/premchandarreddy/" class="home__social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="bx bxl-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Prem-Reddy30" class="home__social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="bx bxl-github"></i>
+                        </a>
+                        <a href="mailto:premchandarreddy3010@gmail.com" class="home__social-icon" aria-label="Email">
+                            <i class="bx bx-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home__img-wrap">
+                    <div class="home__img-frame">
+                        <img class="home__blob-img" src="prem.jpg" alt="Portrait of Papasani Prem Chandar Reddy">
+                    </div>
+                </div>
             </div>
         </section>
- <!-- ======= main.js link======= -->
- <script src="main.js"> </script>
- <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"> </script> 
 
+        <!-- ===== ABOUT ===== -->
+        <section class="about section" id="about">
+            <h2 class="section-title">About Me</h2>
 
-  <!--===== ABOUT =====-->
-  <section class="about section " id="about">
-    <h2 class="section-title">About</h2>
-
-    <div class="about__container bd-grid">
-        <div class="about__img">
-            <img src="my about.jpg" alt="about me">
-        </div>
-        
-        <div>
-            <h2 class="about__subtitle">I'am Prem Chandar Reddy</h2>
-            <p class="about__text">
-
-I am a passionate Web Developer and AI Enthusiast with expertise in Python, Java, HTML, CSS, JavaScript, and AI technologies. I have hands-on experience in Full Stack Web Development and AI-powered applications, with a strong foundation in Data Structures and Algorithms.<br><br>
-I have successfully completed a <b>Python Full Stack Web Development</b> internship and have worked on multiple projects, including an <b>AI-powered Rock-Paper-Scissors game</b> using OpenCV. Additionally, I have earned certifications in <b>Azure Data Fundamentals, Android Developer, and Generative AI</b>.<br><br>
-Currently, I am pursuing a Bachelor of Technology in Artificial Intelligence and Machine Learning (AIML) at Kalasalingam University, Tamil Nadu. I am also an active <b>Learner on New Technologies</b>, where I share my expertise in Web Development and Python through engaging and educational content.<br> <br>
-I am a quick learner, problem solver, and team player who is always eager to explore new technologies. I am seeking opportunities to leverage my skills in a challenging role that fosters innovation and professional growth.  
-
-
-            </p>           
-        </div>                                   
-    </div>
-</section>
-
-<!--===== SKILLS =====-->
-<section class="skills section" id="skills">
-    <h2 class="section-title">Skills</h2>
-
-    <div class="skills__container bd-grid">          
-        <div>
-            <h2 class="skills__subtitle">Professional Skills</h2>
-            <p class="skills__text"> 
-                I specialize in Python, Java, HTML, CSS, JavaScript, and AI technologies, with expertise in Full Stack Web Development and Data Structures & Algorithms. I have hands-on experience with Azure, OpenCV, and AI applications and actively share insights as a Content Creator on LinkedIn.
-
-
-            </p>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bxl-html5 skills__icon'></i>
-                    <span class="skills__name">HTML5</span>
+            <div class="about__container bd-grid">
+                <div class="about__img">
+                    <img src="my about.jpg" alt="Prem Chandar Reddy">
                 </div>
-                <div class="skills__bar skills__html">
 
-                </div>
-                <div>
-                    <span class="skills__percentage">95%</span>
+                <div class="about__content">
+                    <h3 class="about__subtitle">AI &amp; ML Undergraduate &bull; Full-Stack Developer</h3>
+                    <p class="about__text">
+                        I am a motivated and technically proficient B.Tech Computer Science (AI &amp; ML) undergraduate at Kalasalingam Academy of Research and Education with a strong foundation in artificial intelligence, machine learning, deep learning, and full-stack web development.
+                    </p>
+                    <p class="about__text">
+                        Skilled in building data-driven models alongside responsive, user-focused web applications, I combine solid software engineering principles with strong analytical thinking, problem decomposition, and algorithmic reasoning. Through academic research, internships, hackathons, and serving as Membership Chair of the ACM Student Chapter, I strive to deliver meaningful impact across collaborative teams.
+                    </p>
+
+                    <div class="about__highlights">
+                        <div class="highlight-card">
+                            <span class="highlight-card__value">7.5/10</span>
+                            <span class="highlight-card__label">B.Tech CGPA (AIML)</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-card__value">ICISML 2026</span>
+                            <span class="highlight-card__label">Research Paper</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-card__value">3x Top-5</span>
+                            <span class="highlight-card__label">Hackathon Finishes</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bxl-css3 skills__icon'></i>
-                    <span class="skills__name">CSS3</span>
-                </div>
-                <div class="skills__bar skills__css">
-                    
-                </div>
-                <div>
-                    <span class="skills__percentage">85%</span>
-                </div>
-            </div>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bxl-javascript skills__icon' ></i>
-                    <span class="skills__name">JAVASCRIPT</span>
-                </div>
-                <div class="skills__bar skills__js">
-                    
-                </div>
-                <div>
-                    <span class="skills__percentage">65%</span>
-                </div>
-            </div>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bxl-python skills__icon'></i>
-                    <span class="skills__name">PYTHON</span>
-                </div>
-                <div class="skills__bar skills__ux">
-                    
-                </div>
-                <div>
-                    <span class="skills__percentage">85%</span>
-                </div>
-            </div>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bxl-java skills__icon'> </i>
-                    <span class="skills__name">JAVA</span>
-                </div>
-                <div class="skills__bar skills__js">
-                    
-                </div>
-                <div>
-                    <span class="skills__percentage">75%</span>
-                </div>
-            </div>
-            <div class="skills__data">
-                <div class="skills__names">
-                    <i class='bx bx-cog skills__icon'></i>
-                    <span class="skills__name">Soft Skills</span>
-                </div>
-                <div class="skills__bar skills__js">
-                    
-                </div>
-                <div>
-                    <span class="skills__percentage">65%</span>
-                </div>
-            </div>
-        </div>
-        
-        <div>              
-            <img src="my skills2.jpg" alt="Skills illustration" class="skills__img">
-        </div>
-    </div>
-</section>
+        </section>
 
-<!-- Education and Experience Section -->
-<div id="edu">
-    <div class="cont">
-        <div class="row">
-            <div class="col1">
-                <img src="edu.jpg" alt="education">
+        <!-- ===== EDUCATION & EXPERIENCE ===== -->
+        <section class="edu section" id="education">
+            <h2 class="section-title">Education &amp; Experience</h2>
+
+            <div class="edu__container bd-grid">
+                <div class="edu__grid">
+                    <!-- Education Column -->
+                    <div class="timeline-card">
+                        <div class="timeline-card__header">
+                            <i class="bx bxs-graduation"></i>
+                            <h3>Education</h3>
+                        </div>
+
+                        <div class="timeline">
+                            <div class="timeline__item">
+                                <span class="timeline__date">2023 &ndash; Present</span>
+                                <h4 class="timeline__title">Kalasalingam Academy of Research and Education</h4>
+                                <p class="timeline__subtitle">B.Tech Computer Science and Engineering (AIML)</p>
+                                <div class="timeline__meta">
+                                    <span><i class="bx bx-award"></i> CGPA: 7.5 / 10</span>
+                                    <span><i class="bx bx-map-pin"></i> Virudhunagar, Tamil Nadu</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline__item">
+                                <span class="timeline__date">2021 &ndash; 2023</span>
+                                <h4 class="timeline__title">NRI Junior College</h4>
+                                <p class="timeline__subtitle">Intermediate (MPC)</p>
+                                <div class="timeline__meta">
+                                    <span><i class="bx bx-award"></i> Percentage: 66.20%</span>
+                                    <span><i class="bx bx-map-pin"></i> Eluru, Andhra Pradesh</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline__item">
+                                <span class="timeline__date">2020</span>
+                                <h4 class="timeline__title">Sri Chaitanya Techno School</h4>
+                                <p class="timeline__subtitle">Secondary Education (Class X)</p>
+                                <div class="timeline__meta">
+                                    <span><i class="bx bx-award"></i> Percentage: 99.33%</span>
+                                    <span><i class="bx bx-map-pin"></i> Eluru, Andhra Pradesh</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience & Leadership Column -->
+                    <div class="timeline-card">
+                        <div class="timeline-card__header">
+                            <i class="bx bxs-briefcase"></i>
+                            <h3>Experience &amp; Leadership</h3>
+                        </div>
+
+                        <div class="timeline">
+                            <div class="timeline__item">
+                                <span class="timeline__date">AY 2025 &ndash; 2026</span>
+                                <h4 class="timeline__title">Membership Chair &ndash; ACM Student Chapter</h4>
+                                <p class="timeline__subtitle">Association for Computing Machinery, Kalasalingam University</p>
+                                <p class="timeline__desc">Led student engagement, member onboarding, and technical community initiatives.</p>
+                            </div>
+
+                            <div class="timeline__item">
+                                <span class="timeline__date">Dec 2024 &ndash; Mar 2025</span>
+                                <h4 class="timeline__title">Full-Stack Web Development Intern</h4>
+                                <p class="timeline__subtitle">Rinex Solutions</p>
+                                <p class="timeline__desc">Built responsive front-end interfaces and full-stack web features using modern web technologies.</p>
+                            </div>
+
+                            <div class="timeline__item">
+                                <span class="timeline__date">Oct 2023 &ndash; Jan 2024</span>
+                                <h4 class="timeline__title">Artificial Intelligence Intern</h4>
+                                <p class="timeline__subtitle">Teachnook Solutions</p>
+                                <p class="timeline__desc">Applied foundational AI and machine learning workflows to practical classification and data tasks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="col2">
-                <u><h1>Education & Experience</h1></u>
-                <div class="tab-titles">
-                    <div class="tab-links active-link" onclick="opentab('Experience', event)">Experience</div>
-                    <div class="tab-links" onclick="opentab('Education', event)">Education</div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="skills section" id="skills">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills__container bd-grid">
+                <div class="skills__bars-col">
+                    <h3 class="skills__subtitle">Core Technical Proficiencies</h3>
+                    <p class="skills__text">
+                        Hands-on expertise across AI/ML, Java, MySQL, Python, and responsive front-end web development backed by strong Data Structures &amp; Algorithms fundamentals.
+                    </p>
+
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="bx bxl-html5 skills__icon"></i>
+                            <span class="skills__name">HTML5 &amp; CSS3 (Responsive Design)</span>
+                        </div>
+                        <span class="skills__percentage">90%</span>
+                        <div class="skills__bar" style="width: 90%;"></div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="bx bxl-python skills__icon"></i>
+                            <span class="skills__name">Python &amp; AI / ML / Deep Learning</span>
+                        </div>
+                        <span class="skills__percentage">85%</span>
+                        <div class="skills__bar" style="width: 85%;"></div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="bx bxl-java skills__icon"></i>
+                            <span class="skills__name">Java &amp; Object-Oriented Programming</span>
+                        </div>
+                        <span class="skills__percentage">80%</span>
+                        <div class="skills__bar" style="width: 80%;"></div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="bx bxs-data skills__icon"></i>
+                            <span class="skills__name">MySQL &amp; Database Persistence</span>
+                        </div>
+                        <span class="skills__percentage">75%</span>
+                        <div class="skills__bar" style="width: 75%;"></div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__names">
+                            <i class="bx bxl-javascript skills__icon"></i>
+                            <span class="skills__name">JavaScript &amp; Front-End Development</span>
+                        </div>
+                        <span class="skills__percentage">75%</span>
+                        <div class="skills__bar" style="width: 75%;"></div>
+                    </div>
                 </div>
-                <div class="tab-contents active-tab" id="Experience">
-                    <ul>
-                        <li><span>Oct 2023 - Jan 2024</span><br>Artificial Intelligence in Teachnook Solutions Internship</li>
-                        <li><span>Dec 2024 - Mar 2025</span><br>Web Development Full Stack Rinex Solutions Internship</li>
-                        
-                    </ul>
-                </div>
-                <div class="tab-contents" id="Education">
-                    <ul>
-                        <li><span>2025 - Current</span><br>KALASALINGAM UNIVERSITY<br>
-                            Bachelor of Technology in CSE with AI & ML<br>Current CGPA: 7.5</li>
-                        <li><span>2021 - 2023</span><br>NRI JUNIOR COLLEGE<br>
-                            MPC<br>Overall Percentage: 74%</li>
-                        <li><span>2020</span><br>SRI CHAITANYA TECHNO SCHOOL<br>Percentage: 99%</li>
-                    </ul>
+
+                <div class="skills__cards-col">
+                    <div class="skill-group-grid">
+                        <div class="skill-group">
+                            <h4><i class="bx bx-code-alt"></i> Languages &amp; Tools</h4>
+                            <div class="pill-list">
+                                <span class="pill">Java</span>
+                                <span class="pill">MySQL</span>
+                                <span class="pill">Python</span>
+                                <span class="pill">HTML5</span>
+                                <span class="pill">CSS3</span>
+                                <span class="pill">JavaScript</span>
+                                <span class="pill">Firebase</span>
+                                <span class="pill">Microsoft 365</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <h4><i class="bx bx-brain"></i> Technical &amp; Areas of Interest</h4>
+                            <div class="pill-list">
+                                <span class="pill">Artificial Intelligence</span>
+                                <span class="pill">Machine Learning</span>
+                                <span class="pill">Deep Learning</span>
+                                <span class="pill">Data Structures &amp; Algorithms</span>
+                                <span class="pill">Natural Language Processing</span>
+                                <span class="pill">Software Engineering</span>
+                                <span class="pill">Software Testing</span>
+                                <span class="pill">Responsive Designing</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <h4><i class="bx bx-group"></i> Soft Skills</h4>
+                            <div class="pill-list">
+                                <span class="pill">Leadership</span>
+                                <span class="pill">Self-learning</span>
+                                <span class="pill">Dependability</span>
+                                <span class="pill">Communication</span>
+                                <span class="pill">Team Work</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-group">
+                            <h4><i class="bx bx-globe"></i> Languages</h4>
+                            <div class="pill-list">
+                                <span class="pill">English</span>
+                                <span class="pill">Telugu</span>
+                                <span class="pill">Hindi</span>
+                                <span class="pill">Tamil (Basic)</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
-</div>
+        </section>
 
-             <!-----------my work------>
-             <section class="work section" id="work">
-                <h2 class="section-title">My Work</h2>
+        <!-- ===== RESEARCH PAPERS ===== -->
+        <section class="research section" id="research">
+            <h2 class="section-title">Research Paper</h2>
 
-                <div class="work__container bd-grid">
-                    <a href="https://www.hackerrank.com/profile/premchandarredd1" class="work__img">
-                        <img src="hac2.jpg" alt="hackerrank">
+            <div class="bd-grid">
+                <article class="research-card">
+                    <div class="research-card__top">
+                        <span class="research-card__badge">ICISML 2026 &bull; To be published</span>
+                        <span class="research-card__year">2026</span>
+                    </div>
+                    <h3 class="research-card__title">
+                        Enhancing Ophthalmic Diagnosis Through Automated Cataract Detection Using VGG16
+                    </h3>
+                    <p class="research-card__desc">
+                        Developed a VGG16-based deep learning model for automated cataract detection from retinal fundus images using the ODIR dataset, applying image preprocessing and augmentation techniques to achieve over 90% classification accuracy.
+                    </p>
+                    <div class="pill-list">
+                        <span class="pill">VGG16</span>
+                        <span class="pill">Deep Learning</span>
+                        <span class="pill">Medical Imaging</span>
+                        <span class="pill">ODIR Dataset</span>
+                        <span class="pill">&gt;90% Accuracy</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section class="projects section" id="projects">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="bd-grid">
+                <!-- Featured Academic Projects from Resume -->
+                <h3 class="subsection-title">Featured Academic Projects</h3>
+                <div class="featured-projects">
+                    <article class="featured-card">
+                        <div class="featured-card__icon">
+                            <i class="bx bx-bot"></i>
+                        </div>
+                        <div class="featured-card__body">
+                            <h4 class="featured-card__title">AI-Powered Multilingual Agriculture Assistant</h4>
+                            <p class="featured-card__desc">
+                                Built a multilingual AI chatbot supporting 5 Indian languages, providing climate-based farming recommendations, crop disease prediction, and regional market price forecasting, integrated with Firebase authentication.
+                            </p>
+                            <div class="pill-list">
+                                <span class="pill">AI Chatbot</span>
+                                <span class="pill">5 Indian Languages</span>
+                                <span class="pill">Crop Disease Prediction</span>
+                                <span class="pill">Firebase Auth</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="featured-card">
+                        <div class="featured-card__icon">
+                            <i class="bx bx-library"></i>
+                        </div>
+                        <div class="featured-card__body">
+                            <h4 class="featured-card__title">Library Management System</h4>
+                            <p class="featured-card__desc">
+                                Developed a system to manage books, members, and issue/return transactions. Implemented CRUD operations and database persistence while applying OOP principles and exception handling to improve system reliability and maintainability.
+                            </p>
+                            <div class="pill-list">
+                                <span class="pill">Java</span>
+                                <span class="pill">MySQL</span>
+                                <span class="pill">OOP</span>
+                                <span class="pill">CRUD &amp; Persistence</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Visual Web & Python Projects -->
+                <h3 class="subsection-title">Web &amp; Application Showcase</h3>
+                <div class="work__container">
+                    <a href="https://github.com/Prem-Reddy30/Smart-Education" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="smartedu.png" alt="Smart Education Platform">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Smart Education</h4>
+                            <p>Interactive learning platform with responsive layouts and student resources.</p>
+                        </div>
                     </a>
-                    <a href="https://leetcode.com/u/6S27MDDmmq/" class="work__img">
-                        <img src="leet.png" alt="leetcode">
+
+                    <a href="https://github.com/Prem-Reddy30/R-P-S-Game" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="r p s game.png" alt="AI Rock Paper Scissors Game">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>AI-Powered Rock Paper Scissors</h4>
+                            <p>Real-time hand gesture recognition game powered by OpenCV and Python.</p>
+                        </div>
                     </a>
-                    <a href="https://www.linkedin.com/in/premchandarreddy/" class="work__img">
-                        <img src="linkdin.png" alt="linkedin"><h3>LinkedIn</h3>
+
+                    <a href="https://github.com/Prem-Reddy30/Gym-Website" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="fit gym.png" alt="Gym Fit Website">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Gym Fit</h4>
+                            <p>Modern fitness center web application with program highlights and responsive UI.</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Prem-Reddy30/Snake-Game-Python" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="python snake game.png" alt="Python Snake Game">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Python Snake Game</h4>
+                            <p>Classic arcade snake game built in Python with score tracking.</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Prem-Reddy30" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="attendance.png" alt="Class Attendance Calculator">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Class Attendance Calculator</h4>
+                            <p>Utility web tool helping students track and forecast attendance targets.</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Prem-Reddy30" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="travel.png" alt="Travel Website">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Travel Website</h4>
+                            <p>Destination showcase website featuring clean navigation and visual cards.</p>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/Prem-Reddy30/portfolio" class="project-card" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card__img">
+                            <img src="portfolio.png" alt="Personal Portfolio Website">
+                        </div>
+                        <div class="project-card__content">
+                            <h4>Portfolio Website</h4>
+                            <p>Responsive personal portfolio showcasing research, education, and projects.</p>
+                        </div>
                     </a>
                 </div>
-            </section>
 
-            <!--===== Projects=====-->
-            <section class="work section" id="projects">
-                <h2 class="section-title">Projects</h2>
+                <!-- Coding Profiles -->
+                <h3 class="subsection-title">Coding &amp; Developer Profiles</h3>
+                <div class="profiles__container">
+                    <a href="https://www.hackerrank.com/profile/premchandarredd1" class="profile-card" target="_blank" rel="noopener noreferrer">
+                        <img src="hac2.jpg" alt="HackerRank Profile">
+                        <div>
+                            <h4>HackerRank</h4>
+                            <span>Problem Solving &amp; Java</span>
+                        </div>
+                    </a>
 
-                <div class="work__container bd-grid">
-                    
-                    <a href="https://github.com/Prem-Reddy30" class="work__img" target="_blank">
-                        <img src="attendance.png" alt="Attendance Calculator"><h3>Class<br>Attendance Calculator</h3>
+                    <a href="https://leetcode.com/u/6S27MDDmmq/" class="profile-card" target="_blank" rel="noopener noreferrer">
+                        <img src="leet.png" alt="LeetCode Profile">
+                        <div>
+                            <h4>LeetCode</h4>
+                            <span>Data Structures &amp; Algorithms</span>
+                        </div>
                     </a>
-                    <a href="https://github.com/Prem-Reddy30" class="work__img" target="_blank">
-                        <img src="travel.png" alt="Travel Website Project"><h3>Travel Website</h3>
-                    </a>
-                    <a href="https://github.com/Prem-Reddy30/R-P-S-Game" class="work__img" target="_blank">
-                        <img src="r p s game.png" alt="AI Rock Paper Scissors Game"><h3>AI-Powered<br>Rock Paper Scissors</h3>
-                    </a>
-                    <a href="#home" class="work__img">
-                        <img src="portfolio.png" alt="Portfolio Website Project"><h3>Portfolio Website</h3>
-                    </a>
-                    <a href="https://github.com/Prem-Reddy30/Gym-Website" class="work__img" target="_blank">
-                        <img src="fit gym.png" alt="Gym Fitness Application"><h3>Gym Fit</h3>
-                    </a>
-                    <a href="https://github.com/Prem-Reddy30/Snake-Game-Python" class="work__img" target="_blank">
-                        <img src="python snake game.png" alt="Python Snake Game Project"><h3>Python Snake Game</h3>
-                    </a>
-                    <a href="https://github.com/Prem-Reddy30/Smart-Education" class="work__img" target="_blank">
-                        <img src="smartedu.png" alt="Smart Education Platform"><h3>Smart Education</h3>
+
+                    <a href="https://www.linkedin.com/in/premchandarreddy/" class="profile-card" target="_blank" rel="noopener noreferrer">
+                        <img src="linkdin.png" alt="LinkedIn Profile">
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <span>Connect &amp; Updates</span>
+                        </div>
                     </a>
                 </div>
-            </section>
-           
-            
-            <!--===== CONTACT =====-->
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
+            </div>
+        </section>
 
-                <div class="contact__container bd-grid">
+        <!-- ===== CERTIFICATIONS & HONORS ===== -->
+        <section class="honors section" id="honors">
+            <h2 class="section-title">Certifications &amp; Honors</h2>
+
+            <div class="honors__container bd-grid">
+                <div class="honors__grid">
+                    <!-- Honors & Recognitions -->
+                    <div class="info-panel">
+                        <h3 class="info-panel__title"><i class="bx bx-trophy"></i> Honors &amp; Recognitions</h3>
+                        <ul class="bullet-list">
+                            <li>
+                                <strong>ACM Student Chapter Membership Chair (AY 2025&ndash;2026):</strong> Served at Kalasalingam University, showcasing leadership and dedication to the computing community.
+                            </li>
+                            <li>
+                                <strong>Top 4 among 70 Teams:</strong> GenAI Forge Hackathon &ldquo;Innovation Redefined for Success&rdquo;, organized by ICFAI Foundation for Higher Education, Bangalore (Feb 26&ndash;27).
+                            </li>
+                            <li>
+                                <strong>4th Prize &ndash; DISFRUTAR 2K25 Hackathon:</strong> Organized by Kalasalingam Academy of Research and Education.
+                            </li>
+                            <li>
+                                <strong>Top 5 Runners out of 50 Teams:</strong> State Level Hackathon on Website Development organized by A.K.D. Dharma Raja Women's College, Rajapalayam.
+                            </li>
+                            <li>
+                                <strong>ACM India Summer School 2025:</strong> Attended the intensive program on IoT &amp; Next-Gen Networks (June 16&ndash;27, 2025).
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="info-panel">
+                        <h3 class="info-panel__title"><i class="bx bx-certification"></i> Certifications</h3>
+                        <div class="cert-list">
+                            <div class="cert-item">
+                                <i class="bx bx-check-shield"></i>
+                                <div>
+                                    <h4>Web Development Course</h4>
+                                    <span>Rinex Technologies, Partnered by Google for Education</span>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <i class="bx bx-check-shield"></i>
+                                <div>
+                                    <h4>Artificial Intelligence Fundamentals</h4>
+                                    <span>IBM SkillsBuild</span>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <i class="bx bx-check-shield"></i>
+                                <div>
+                                    <h4>AI Upskilling: Technical Foundations</h4>
+                                    <span>Qualcomm Academy</span>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <i class="bx bx-check-shield"></i>
+                                <div>
+                                    <h4>TCS iON Career Edge Young Professional</h4>
+                                    <span>TATA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="contact section" id="contact">
+            <h2 class="section-title">Contact</h2>
+
+            <div class="contact__container bd-grid">
+                <div class="contact__info">
+                    <div class="contact__detail">
+                        <i class="bx bx-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+918885462451">+91 8885462451</a>
+                        </div>
+                    </div>
+                    <div class="contact__detail">
+                        <i class="bx bx-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:premchandarreddy3010@gmail.com">premchandarreddy3010@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact__detail">
+                        <i class="bx bx-map"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <span>Eluru, Andhra Pradesh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__form-wrap">
                     <form name="submit-to-google-sheet" class="contact__form">
-                        <input name="Name" type="text" placeholder="Name" class="contact__input" required>
-                        <input name="Email" type="email" placeholder="Email" class="contact__input" required>
-                        <textarea name="Message" cols="0" rows="6" placeholder="Message" class="contact__input" required></textarea>
-                        <button type="submit" class="contact__button button">Send</button>
+                        <input name="Name" type="text" placeholder="Your Name" class="contact__input" required>
+                        <input name="Email" type="email" placeholder="Your Email" class="contact__input" required>
+                        <textarea name="Message" rows="5" placeholder="Your Message" class="contact__input" required></textarea>
+                        <button type="submit" class="contact__button button">Send Message</button>
                     </form>
-                    <div id="success-message" style="display: none; color: #4CAF50; text-align: center; margin-top: 10px;">
-                        âœ… Message sent successfully!
+                    <div id="success-message" class="form-status form-status--success" hidden>
+                        <i class="bx bx-check-circle"></i> Message sent successfully!
                     </div>
-                    <div id="error-message" style="display: none; color: #f44336; text-align: center; margin-top: 10px;">
-                        âŒ Error sending message. Please try again.
+                    <div id="error-message" class="form-status form-status--error" hidden>
+                        <i class="bx bx-error-circle"></i> Error sending message. Please try again.
                     </div>
                 </div>
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer">
-            <p class="footer__title">Prem Chandar Reddy</p>
-            <div class="footer__social">
-                <a href="https://www.linkedin.com/in/premchandarreddy/" class="footer__icon"><i class='bx bxl-linkedin' ></i></a>
-                <a href="https://github.com/Prem-Reddy30" class="footer__icon"><i class='bx bxl-github' ></i></a>
-                <a href="https://mailto:premchandarreddy3010@gmail.com" class="footer__icon"><i class='bx bx-mail-send' ></i></a>
-
             </div>
-            <p class="footer__copy">&#169; Prem Chandar Reddy. All rights reserved</p>
-        </footer>
-        
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p class="footer__title">Papasani Prem Chandar Reddy</p>
+        <div class="footer__social">
+            <a href="https://www.linkedin.com/in/premchandarreddy/" class="footer__icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="https://github.com/Prem-Reddy30" class="footer__icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+            <a href="mailto:premchandarreddy3010@gmail.com" class="footer__icon" aria-label="Email"><i class="bx bx-envelope"></i></a>
+            <a href="https://www.hackerrank.com/profile/premchandarredd1" class="footer__icon" target="_blank" rel="noopener noreferrer" aria-label="HackerRank"><i class="bx bx-code-curly"></i></a>
+        </div>
+        <p class="footer__copy">
+            &copy; 2026 Papasani Prem Chandar Reddy. All rights reserved. &bull;
+            <a href="https://github.com/Prem-Reddy30/portfolio" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Source Repo</a>
+        </p>
+    </footer>
+
+    <!-- ScrollReveal & Main Script -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
 </body>
 </html>
